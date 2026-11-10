@@ -1,0 +1,17 @@
+.git
+**/node_modules
+**/target
+**/dist
+**/build
+**/.build
+**/vendor
+**/__pycache__
+**/.pytest_cache
+**/.mypy_cache
+**/.ruff_cache
+**/.dart_tool
+**/.pub-cache
+**/.gradle
+**/_build
+**/deps
+**/obj

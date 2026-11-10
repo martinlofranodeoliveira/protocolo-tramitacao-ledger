@@ -1,0 +1,23 @@
+name: native-owned-postgresql
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  native-package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Build pinned Go SDK artifact and PostgreSQL runtime
+        timeout-minutes: 12
+        run: sh scripts/check.sh prepare
+      - name: Native SDK, parser, TCP, CLI and installed module consumer offline
+        timeout-minutes: 5
+        run: sh scripts/check.sh test
+      - name: Asserting loopback HTTP demo in fresh owned cluster offline
+        timeout-minutes: 2
+        run: sh scripts/check.sh demo
