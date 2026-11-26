@@ -5,6 +5,8 @@ case leaves custody with its origin until the destination acknowledges it.
 Accept and cancel compete for one pending transfer; exact retries return the
 original receipt even after custody changes again.
 
+[Read the document custody project overview on LOFRANO Tecnologia (Portuguese)](https://lofranotecnologia.com.br/projetos/protocolo-tramitacao-ledger/)
+
 [Português](README.pt-BR.md) · [SDK contract](docs/SDK.md) · [Code origin](docs/ORIGIN.md)
 
 Use it to study a transactional handoff, compare idempotency with optimistic
